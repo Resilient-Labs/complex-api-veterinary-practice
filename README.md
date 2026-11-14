@@ -23,6 +23,8 @@ The application requires an internet connection to access its external APIs. API
 
 ## Screenshots and Demo
 
+Live Link: https://complex-api-veterinary-practice-xi.vercel.app/
+
 ### Application Interface
 
 ![Aurora MED SPA application interface](img/vet-api.png)
