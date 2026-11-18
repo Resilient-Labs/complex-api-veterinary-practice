@@ -1,8 +1,22 @@
-### Complex API 1
-Goal: Build a simple front-end app that uses data returned from one api to make a request to another api to create something that would be beneficial to a veterinary practice
+# Veterinary Practice — Pet Medication Lookup
 
-[Live](https://kinzarehman.github.io/complex-api-veterinary-practice/)
+🌐 **Live Demo:** https://kinzarehman.github.io/complex-api-veterinary-practice/
 
+## What I built
+
+A front-end app for a veterinary practice that chains two public data sources together to look up medication information for a pet breed.
+
+## How it works
+
+1. Type a pet breed and click Submit.
+2. The app first queries the City of Bloomington open-data animal records for that breed.
+3. It then uses the breed from that result to query the FDA Animal & Veterinary adverse-event API, and shows the FDA disclaimer, the animal's gender, and the drug manufacturer's name and registration number for the matching record.
+
+So the breed you enter in the first API becomes the search term for the second API.
+
+## Limits
+
+- Search is keyword-sensitive, and results depend on matching records existing in both datasets.
 
 ## View
 <p align="center">
