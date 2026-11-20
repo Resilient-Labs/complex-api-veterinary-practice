@@ -1,6 +1,9 @@
 # 🐾 Bloomington Shelter Animal Explorer
 
 A simple front-end app that displays Bloomington animal shelter records and lets users learn about each animal's breed. It was created for a veterinary practice API assignment and could help staff and clients explore shelter records and general breed information.
+## Project Preview & Site Link
+
+https://complex-veterinary-api.onrender.com
 
 <img width="817" height="390" alt="Screenshot 2026-10-11 at 2 09 32 AM" src="https://github.com/user-attachments/assets/30daf7cc-3ea4-4230-a160-de76c6892298" />
 
