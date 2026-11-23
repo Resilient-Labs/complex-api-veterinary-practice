@@ -2,6 +2,8 @@
 
 A small web app that takes a pet's weight in pounds, converts it to kilograms, and works out a drug dose in milliliters. It also checks the FDA's veterinary adverse event reports for cases with a similar-weight animal.
 
+**Live Site**: https://lou7776.github.io/complex-api-veterinary-practice/
+
 <img width="772" height="464" alt="Screenshot 2026-10-26 at 1 33 18 AM" src="https://github.com/user-attachments/assets/f1c2dacb-751f-41d5-83b1-137b8a5350c9" />
 
 
