@@ -1,6 +1,6 @@
 # Veterinary Practice API App
 
-A simple front-end application that pulls data from one API and uses it to trigger a second API request to create something useful for a veterinary practice.
+A front-end app that helps veterinary teams give location-specific dog-walking advice. Enter a US ZIP code to look up its location, retrieve the current temperature for that area, and see a weather-based recommendation for walking a dog safely.
 
 ## Demo
 
@@ -9,53 +9,43 @@ https://dagmawitesfay.github.io/api-veterinary-app/
 
 ## Overview
 
-This project is designed to simulate a real-world workflow in a veterinary setting:
+Users enter a US ZIP code to get a location-specific dog-walking recommendation. The app converts the ZIP code into coordinates, retrieves the current temperature for those coordinates, and compares it with a practical temperature guide:
 
-- Fetch ZIPCODE from the first api to extract the latitude and longitude  
-- Use those data as query param to second api 
+- Below 32°F: keep walks short and consider a coat for small or short-haired dogs
+- 32–75°F: normal walks are generally safe
+- 76–85°F: shorten the walk and provide water
+- Above 85°F: walk early in the morning or evening and avoid hot pavement
 
-
-This is useful because it shows how data from different systems can be combined into a workflow that supports a veterinary practice.
+This gives veterinary staff or pet owners a quick weather check that supports safer walking decisions rather than presenting raw forecast data alone.
 
 ## Tech Stack
 
 This project is a lightweight front-end app using:
 
 - HTML / CSS / JavaScript
-- One API for reading data
-- A second API for creating records or actions
+- Zippopotam.us for ZIP code location data
+- Open-Meteo for the current temperature
 
 ## Getting Started
 
-1. Clone the repository
-2. Open the project in your code editor
-3. Start the app locally
-
-Example:
-
-```bash
-npm install
-npm run dev
-```
-
-If your project uses a different setup, follow the commands in your package configuration instead.
+1. Clone the repository.
+2. Open `index.html` in a browser, or serve the project with a local static server.
 
 ## How It Works
 
-The app follows a simple API flow:
+The app follows this workflow:
 
 ```text
-Fetch data from API 1
-  -> display or prepare the result
-  -> send relevant information to API 2
-  -> create a veterinary-related record or action
+Enter a US ZIP code
+  -> Zippopotam.us resolves the location and coordinates
+  -> Open-Meteo returns the current temperature
+  -> The app applies the walking-safety temperature guide
+  -> A location, temperature, and recommended walking action are displayed
 ```
-
-This pattern is common in real systems where one service provides information and another service performs an operation.
 
 ## Project Goal
 
-The main objective is to build a practical front-end app that connects multiple APIs to create a meaningful veterinary workflow. The result should be clean, functional, and easy for a user to operate.
+The project demonstrates how a veterinary-facing front-end can combine geolocation and weather data to turn an environmental condition into clear, actionable pet-care guidance.
 
 ## License
 
