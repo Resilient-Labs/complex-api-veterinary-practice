@@ -1,22 +1,34 @@
-# 🐾 Project: Complex API 1 - Veterinary Practice
+# Pet Stores Nearby
 
-### Goal: Build a simple front-end app that uses data returned from one api to make a request to another api to create something that would be beneficial to a veterinary practice.
+Enter an address and get a list of pet shops near it.
 
-### How to submit your code for review:
+Live Link: https://tbrown320.github.io/complex-api-veterinary-practice/
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+![Screenshot of Stores](Screenshot.png)
 
-Example:
+## What it does
+
+- Takes an address and geocodes it to latitude and longitude with the Geocode API.
+- Finds pet shops within 10,000 metres of that location with the LocationIQ Nearby API and lists their names.
+
+## Tech stack
+
+- HTML, CSS, JavaScript (no build step, no server)
+- Geocode API (`geocode.maps.co`) — address to coordinates
+- LocationIQ Nearby API — pet shops near those coordinates
+
+## How to run it
+
+Open `index.html` in a browser, type an address, and click **Find Pet Shops**.
+
+## Project structure
+
 ```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
+index.html      - address input, button, and the store list
+css/style.css   - page styling
+js/main.js      - geocoding, pet shop lookup, and rendering the list
 ```
+
+---
+
+Thay Brown — thaybrown22@gmail.com · https://thaythecoder.netlify.app · https://github.com/tbrown320 · https://www.linkedin.com/in/thaybrown
